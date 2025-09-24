@@ -1,0 +1,43 @@
+# Windows 系統檔案
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# PowerShell 產生的暫存檔
+*.ps1~
+*.ps1.save
+*.ps1.bak
+
+# VSCode 設定
+.vscode/
+
+# 日誌與暫存資料夾
+logs/
+*.log
+*.tmp
+
+# JSON 設定與統計檔案
+config/settings.json
+logs/daily_usage.json
+
+# 排程任務暫存
+*.Task.xml
+
+# Python/Node/其他常見暫存
+__pycache__/
+node_modules/
+.env
+
+# 其他
+UpdateReports/
+*.bak
+*.swp
+*.swo
+
+# 忽略 bat/ps1 以外的可執行檔
+*.exe
+*.dll
+*.obj
+*.class
+*.out

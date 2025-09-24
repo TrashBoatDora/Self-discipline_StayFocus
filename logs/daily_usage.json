@@ -1,9 +1,15 @@
 ﻿{
-    "date":  "2025-09-24",
+    "date":  "2025-09-25",
     "programUsage":  [
+                         {
+                             "programName":  "RiotClientServices.exe",
+                             "sessions":  [
 
+                                          ],
+                             "totalMinutes":  0
+                         }
                      ],
     "websiteBlocked":  true,
-    "programsBlocked":  false,
-    "lastReset":  "2025-09-24T16:33:30"
+    "programsBlocked":  true,
+    "lastReset":  "2025-09-25T00:00:30"
 }

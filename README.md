@@ -176,7 +176,6 @@ Unregister-ScheduledTask -TaskName "SelfDisciplineMonitor" -Confirm:$false
 - 自動監控和統計功能
 
 ### 2025/09/19 重大更新內容
-## 2025/09/19 重大更新內容
 
 ### 監控重設自動重置狀態
 - 執行「設定監控.bat」時，會自動重置 daily_usage.json，避免舊狀態誤判導致網站無法重新封鎖。
@@ -192,15 +191,3 @@ Unregister-ScheduledTask -TaskName "SelfDisciplineMonitor" -Confirm:$false
    詳細設定方式請參考各防毒軟體官方說明。
 
 ----
-
-## 授權條款
-
-本專案採用 MIT 授權條款，您可以自由使用、修改和分發此程式。
-
-## 貢獻
-
-歡迎提交 Issue 和 Pull Request 來改善這個專案！
-
----
-
-免責聲明: 此工具僅作為自律輔助使用，無法完全阻止有決心的使用者繞過限制。請配合個人意志力使用以達到最佳效果。
