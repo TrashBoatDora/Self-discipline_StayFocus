@@ -1,0 +1,58 @@
+﻿{
+    "version":  "1.0",
+    "settings":  {
+                     "blockedPrograms":  [
+                                             {
+                                                 "name":  "League of Legends",
+                                                 "executable":  "League of Legends.exe",
+                                                 "enabled":  true
+                                             },
+                                             {
+                                                 "name":  "Steam",
+                                                 "executable":  "steam.exe",
+                                                 "enabled":  true
+                                             },
+                                             {
+                                                 "enabled":  true,
+                                                 "name":  "RiotClientServices",
+                                                 "executable":  "RiotClientServices.exe"
+                                             }
+                                         ],
+                     "blockedWebsites":  [
+                                             {
+                                                 "name":  "YouTube",
+                                                 "url":  "youtube.com",
+                                                 "enabled":  true
+                                             },
+                                             {
+                                                 "name":  "Facebook",
+                                                 "url":  "facebook.com",
+                                                 "enabled":  true
+                                             },
+                                             {
+                                                 "url":  "instagram.com",
+                                                 "name":  "Instagram",
+                                                 "enabled":  true
+                                             },
+                                             {
+                                                 "url":  "xiaohongshu.com",
+                                                 "name":  "小紅書",
+                                                 "enabled":  true
+                                             }
+                                         ],
+                     "timeRestrictions":  {
+                                              "enabled":  true,
+                                              "blockStartTime":  "23:00",
+                                              "blockEndTime":  "08:00"
+                                          },
+                     "dailyTimeLimit":  {
+                                            "enabled":  true,
+                                            "maxHoursPerDay":  2
+                                        },
+                     "monitoring":  {
+                                        "checkIntervalSeconds":  60,
+                                        "logEnabled":  true
+                                    }
+                 },
+    "lastUpdated":  "2025-09-23T23:15:15"
+}
